@@ -1,0 +1,47 @@
+[
+  {
+    "id": "3f1c2a9e-7b4d-4c1e-9a2f-5d8e6b7c0a11",
+    "title": "Prepare slides",
+    "description": "Slides for the backend project review",
+    "status": "todo",
+    "dueDate": "2027-01-25",
+    "createdAt": "2026-12-10T09:00:00.000Z",
+    "updatedAt": "2026-12-10T09:00:00.000Z"
+  },
+  {
+    "id": "a2b6d1c4-52e8-4f0a-8c3b-1e9d7f4a6b22",
+    "title": "Write README",
+    "description": "Document install and run steps",
+    "status": "in-progress",
+    "dueDate": "2027-01-20",
+    "createdAt": "2026-12-11T10:30:00.000Z",
+    "updatedAt": "2026-12-12T08:15:00.000Z"
+  },
+  {
+    "id": "c9e4f7a2-18b3-4d65-9f0e-6a2b8c1d3e33",
+    "title": "Set up Postman collection",
+    "description": "Requests for all endpoints",
+    "status": "done",
+    "dueDate": "2026-12-15",
+    "createdAt": "2026-12-12T12:00:00.000Z",
+    "updatedAt": "2026-12-15T16:45:00.000Z"
+  },
+  {
+    "id": "e5d8a1b7-4c92-4e36-a7f1-3b0c9d2e5f44",
+    "title": "Review event loop notes",
+    "description": "Prepare for theory questions",
+    "status": "todo",
+    "dueDate": "2027-02-01",
+    "createdAt": "2026-12-13T14:20:00.000Z",
+    "updatedAt": "2026-12-13T14:20:00.000Z"
+  },
+  {
+    "id": "7b3f9c0d-6a15-4b82-8e4d-2c1a5f7e9a55",
+    "title": "Push project to GitHub",
+    "description": "Public repository for submission",
+    "status": "in-progress",
+    "dueDate": "2027-01-18",
+    "createdAt": "2026-12-14T18:05:00.000Z",
+    "updatedAt": "2026-12-14T18:05:00.000Z"
+  }
+]

@@ -17,7 +17,7 @@ Requires Node.js 22 or newer.
     npm start       # starts the server on PORT or 3000
     npm run dev     # same, with auto-restart on file changes (node --watch)
 
-There are no runtime dependencies, so `npm install` only creates the lockfile state.
+There are no runtime dependencies, so `npm install` has nothing to download.
 
 ## Task fields
 
